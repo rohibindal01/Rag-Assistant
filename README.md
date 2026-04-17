@@ -104,7 +104,3 @@ Documents (PDF / TXT / MD / URL)
 | Vector DB | FAISS (local) |
 | Framework | LangChain |
 | UI | Streamlit |
-
-## 📄 License
-
-MIT
